@@ -1,0 +1,13 @@
+name: GA2 Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 23f3003202@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
